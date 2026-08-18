@@ -23,4 +23,4 @@ Projeto desenvolvido em Python para praticar conceitos fundamentais de programa√
 Clone o reposit√≥rio:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/C4Li0P3/sistema-bancario-python.git
